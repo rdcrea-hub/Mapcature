@@ -1011,7 +1011,7 @@ async function updateRoute() {
 
   const lonlats = waypoints.map(p => `${p[0].toFixed(6)},${p[1].toFixed(6)}`).join('|');
   const selectedProfile = document.getElementById('profile').value;
-  const brouterProfile = selectedProfile === 'road-strict' ? 'car-eco' : selectedProfile;
+  const brouterProfile = selectedProfile === 'road-strict' ? 'fastbike-lowtraffic' : selectedProfile;
   const url = `https://brouter.de/brouter?lonlats=${lonlats}&profile=${brouterProfile}&alternativeidx=0&format=geojson`;
 
   document.getElementById('stats').innerText = t.calculating;
