@@ -7,7 +7,7 @@
     "province": "Liège",
     "commune": "Liège",
     "village": "Centre",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Liege_perron_2012-08-19.jpg/640px-Liege_perron_2012-08-19.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Perron_de_Li%C3%A8ge.jpg?width=800",
     "titres": {
       "fr": "Le Perron de Liège (Place du Marché)",
       "nl": "Het Perron van Luik (Grote Markt)",
@@ -29,7 +29,7 @@
     "province": "Bruxelles",
     "commune": "Bruxelles",
     "village": "Îlot Sacré",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Manneken_Pis%2C_Brussels_%2832650284905%29.jpg/480px-Manneken_Pis%2C_Brussels_%2832650284905%29.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruxelles_Manneken_Pis.jpg?width=800",
     "titres": {
       "fr": "Manneken-Pis",
       "nl": "Manneken Pis",
@@ -51,7 +51,7 @@
     "province": "Namur",
     "commune": "Dinant",
     "village": "Dinant",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Dinant_Citadelle_et_Coll%C3%A9giale.jpg/640px-Dinant_Citadelle_et_Coll%C3%A9giale.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dinant_citadelle_et_coll%C3%A9giale.jpg?width=800",
     "titres": {
       "fr": "La Collégiale Notre-Dame et la Citadelle de Dinant",
       "nl": "Onze-Lieve-Vrouwekerk en Citadel van Dinant",
