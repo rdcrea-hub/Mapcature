@@ -1,0 +1,68 @@
+[
+  {
+    "id": "liege-01",
+    "lat": 50.6456,
+    "lng": 5.5736,
+    "region": "Wallonie",
+    "province": "Liège",
+    "commune": "Liège",
+    "village": "Centre",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Liege_perron_2012-08-19.jpg/640px-Liege_perron_2012-08-19.jpg",
+    "titres": {
+      "fr": "Le Perron de Liège (Place du Marché)",
+      "nl": "Het Perron van Luik (Grote Markt)",
+      "de": "Der Perron von Lüttich",
+      "en": "The Perron of Liège"
+    },
+    "indices": {
+      "fr": "Symbole historique des libertés communales, surmonté d'une pomme de pin et d'une croix.",
+      "nl": "Historisch symbool van gemeentelijke vrijheden, bekroond met een dennenappel.",
+      "de": "Historisches Symbol der städtischen Freiheiten, gekrönt von einem Pinienzapfen.",
+      "en": "Historic symbol of civic freedoms, topped with a pine cone and a cross."
+    }
+  },
+  {
+    "id": "bxl-01",
+    "lat": 50.8450,
+    "lng": 4.3500,
+    "region": "Bruxelles",
+    "province": "Bruxelles",
+    "commune": "Bruxelles",
+    "village": "Îlot Sacré",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Manneken_Pis%2C_Brussels_%2832650284905%29.jpg/480px-Manneken_Pis%2C_Brussels_%2832650284905%29.jpg",
+    "titres": {
+      "fr": "Manneken-Pis",
+      "nl": "Manneken Pis",
+      "de": "Manneken Pis",
+      "en": "Manneken Pis"
+    },
+    "indices": {
+      "fr": "Petite fontaine en bronze de 55 cm célèbre dans le monde entier.",
+      "nl": "Wereldberoemde bronzen fontein van 55 cm hoog.",
+      "de": "Weltberühmter 55 cm hoher Bronzebrunnen.",
+      "en": "World-famous 55 cm tall bronze fountain."
+    }
+  },
+  {
+    "id": "namur-01",
+    "lat": 50.2606,
+    "lng": 4.9125,
+    "region": "Wallonie",
+    "province": "Namur",
+    "commune": "Dinant",
+    "village": "Dinant",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Dinant_Citadelle_et_Coll%C3%A9giale.jpg/640px-Dinant_Citadelle_et_Coll%C3%A9giale.jpg",
+    "titres": {
+      "fr": "La Collégiale Notre-Dame et la Citadelle de Dinant",
+      "nl": "Onze-Lieve-Vrouwekerk en Citadel van Dinant",
+      "de": "Stiftskirche und Zitadelle von Dinant",
+      "en": "Collegiate Church and Citadel of Dinant"
+    },
+    "indices": {
+      "fr": "Reconnaissable à son clocher à bulbe au pied d'une falaise abrupte le long de la Meuse.",
+      "nl": "Herkenbaar aan de peervormige toren aan de voet van een steile rots langs de Maas.",
+      "de": "Erkennbar am Zwiebelturm am Fuße einer steilen Klippe entlang der Maas.",
+      "en": "Recognizable by its onion-domed bell tower at the foot of a steep cliff along the Meuse."
+    }
+  }
+]
